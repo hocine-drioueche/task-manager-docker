@@ -1,6 +1,9 @@
-.venv/
-venv/
-__pycache__/
+.venv
+venv
+__pycache__
 *.pyc
 .env
-*:Zone.Identifier
+.git
+.gitignore
+Dockerfile
+.dockerignore
