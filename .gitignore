@@ -1,9 +1,8 @@
-.venv
-venv
-__pycache__
+cat > .gitignore <<'EOF'
+.venv/
+venv/
+__pycache__/
 *.pyc
 .env
-.git
-.gitignore
-Dockerfile
-.dockerignore
+*:Zone.Identifier
+EOF
